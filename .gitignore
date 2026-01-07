@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+.env.local
+__pycache__/
+*.pyc
+.DS_Store
+backend/ml/assets/
+dist/
+.cache/
