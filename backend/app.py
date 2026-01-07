@@ -10,7 +10,7 @@ from typing import List, Dict, Optional
 import numpy as np
 import cv2
 
-from backend.ml.engine import Analyzer, AnalysisResult
+from ml.engine import Analyzer, AnalysisResult
 
 
 app = FastAPI()
@@ -82,7 +82,7 @@ def compute_status(result: AnalysisResult) -> Dict:
 	status = "Focused"
 	color = "green"
 	proctor_alert = False
-
+  
 	if result.face_count == 0 or result.face_count > 1:
 		status = "Proctor Alert"
 		color = "red"
