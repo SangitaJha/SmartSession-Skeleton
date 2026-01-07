@@ -2,14 +2,14 @@
 
 A full-stack real-time application that monitors student engagement and academic integrity through computer vision and WebSocket communication.
 
-## 🎯 Project Overview
+##  Project Overview
 
 SmartSession captures video from students, analyzes their behavior in real-time, and provides actionable insights to teachers through a live dashboard. The system detects:
 
 - **Proctoring (Integrity)**: Face disappearance, multiple faces, prolonged gaze deviation
 - **Engagement (Confusion)**: Facial expression analysis combining brow furrow, head tilt, and smile detection
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Three-Tier Design
 
@@ -50,7 +50,7 @@ SmartSession captures video from students, analyzes their behavior in real-time,
 - WebSocket `/ws/teacher` - broadcasts analysis results to all teachers
 - HTTP `/health` - server health check
 
-## 🧠 Custom Confusion Detection Algorithm
+##  Custom Confusion Detection Algorithm
 
 The core innovation is detecting student confusion through facial analysis:
 
@@ -238,6 +238,19 @@ Educational project. Not intended for real-world proctoring without additional p
 **Port Already in Use:**
 - Change backend port: `--port 8003`
 - Update `VITE_BACKEND_WS_URL` to match
-# SmartSession Project
 
-Skeleton structure only.
+## 📤 Submission Guidelines
+
+### 1. GitHub Repository:
+- Clean, modular code
+- A `requirements.txt` file
+- A `README.md` that explains how to run it and your architectural approach
+
+### 2. The "Integrity" Video:
+- Record a short (max 3 min) screen share of the app in action
+- **Crucial**: In the video, narrate briefly how your "Confusion Detection" logic works. Show us the code block responsible for it.
+
+### 3. Submission Link: 
+[Insert your Google Form/Email here]
+
+**Good luck. Show us how you build!**
